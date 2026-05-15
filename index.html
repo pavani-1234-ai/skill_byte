@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SkillByte | AI-Powered 5-Minute Daily Learning</title>
+    <meta name="description" content="Learn new skills in just 5 minutes a day with SkillByte's AI-personalized microlearning paths.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css?v=3">
+</head>
+<body>
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span> Skill<span class="text-gradient">Byte</span> AI
+            </div>
+            <nav class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#ai-learning">AI Learning</a>
+                <a href="#skills">Daily Skills</a>
+                <a href="#testimonials">Reviews</a>
+            </nav>
+            <div class="nav-actions">
+                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
+                </button>
+                <a href="#download" class="btn btn-primary">Get App</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="glow-bg"></div>
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <div class="badge">🤖 AI-Powered Microlearning</div>
+                    <h1 class="hero-title">Learn New Skills in Just <span class="text-gradient">5 Minutes a Day</span></h1>
+                    <p class="hero-desc">SkillByte uses advanced Machine Learning to curate bite-sized daily lessons tailored to your career goals and interests. Build habits that stick, faster than ever.</p>
+                    <div class="hero-cta">
+                        <a href="#download" class="btn btn-primary btn-large">Get Started Free</a>
+                        <a href="#how-it-works" class="btn btn-secondary btn-large">See How AI Works</a>
+                    </div>
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <span class="counter" data-target="2M">0</span>+
+                            <span class="stat-label">Active Learners</span>
+                        </div>
+                        <div class="stat">
+                            <span class="counter" data-target="500">0</span>+
+                            <span class="stat-label">Micro-skills</span>
+                        </div>
+                        <div class="stat">
+                            <span class="counter" data-target="98">0</span>%
+                            <span class="stat-label">AI Match Accuracy</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-up delay-1">
+                    <div class="glass-card mockup-wrapper">
+                        <img src="assets/hero_mockup.png" alt="SkillByte Mobile App Dashboard" class="app-mockup">
+                        
+                        <!-- Floating notification elements -->
+                        <div class="floating-notif notif-1">
+                            <div class="notif-icon">🎯</div>
+                            <div class="notif-text">
+                                <strong>Daily Goal Met!</strong>
+                                <span>+50 XP Earned</span>
+                            </div>
+                        </div>
+                        <div class="floating-notif notif-2">
+                            <div class="notif-icon">🧠</div>
+                            <div class="notif-text">
+                                <strong>AI Curriculum Updated</strong>
+                                <span>Based on your recent quiz</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="container text-center">
+                <h2 class="section-title">Why SkillByte?</h2>
+                <p class="section-subtitle">We believe the best way to grow is through consistent, small steps. Our AI engine ensures those steps are exactly what you need.</p>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section id="features" class="features-section">
+            <div class="container">
+                <div class="features-grid">
+                    <div class="feature-card glass-card scroll-reveal">
+                        <div class="feature-icon icon-blue">⏱️</div>
+                        <h3>5-Minute Micro-lessons</h3>
+                        <p>No more hour-long courses. Learn highly actionable skills while drinking your morning coffee.</p>
+                    </div>
+                    <div class="feature-card glass-card scroll-reveal delay-1">
+                        <div class="feature-icon icon-purple">🧠</div>
+                        <h3>AI Personalized Paths</h3>
+                        <p>Our machine learning algorithm adapts to your learning pace and recommends skills that accelerate your specific career trajectory.</p>
+                    </div>
+                    <div class="feature-card glass-card scroll-reveal delay-2">
+                        <div class="feature-icon icon-green">🔔</div>
+                        <h3>Smart Reminders</h3>
+                        <p>Predictive notifications that ping you at the exact time you are most likely to learn, based on your historical data.</p>
+                    </div>
+                    <div class="feature-card glass-card scroll-reveal">
+                        <div class="feature-icon icon-orange">🎮</div>
+                        <h3>Gamified Progress</h3>
+                        <p>Maintain your learning streak, earn achievement badges, and watch your skill tree grow dynamically.</p>
+                    </div>
+                    <div class="feature-card glass-card scroll-reveal delay-1">
+                        <div class="feature-icon icon-pink">📝</div>
+                        <h3>Interactive AI Quizzes</h3>
+                        <p>After each lesson, an AI generates dynamic questions to test your comprehension and reinforce memory retention.</p>
+                    </div>
+                    <div class="feature-card glass-card scroll-reveal delay-2">
+                        <div class="feature-icon icon-yellow">💼</div>
+                        <h3>Career-Focused Topics</h3>
+                        <p>From prompt engineering to effective communication, learn what actually matters in the modern workplace.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- AI Personalized Learning (Interactive) -->
+        <section id="ai-learning" class="ai-learning-section">
+            <div class="container ai-learning-container">
+                <div class="ai-learning-content scroll-reveal">
+                    <h2 class="section-title">The Power of <span class="text-gradient">Adaptive AI</span></h2>
+                    <p class="section-subtitle">SkillByte doesn't just give you a list of courses. Our neural engine builds a unique curriculum just for you.</p>
+                    
+                    <div class="ai-interactive-demo glass-card">
+                        <h3>Try the AI Curriculum Generator</h3>
+                        <div class="demo-form">
+                            <label for="user-role">What is your role?</label>
+                            <input type="text" id="user-role" placeholder="e.g. Product Manager, Developer...">
+                            
+                            <label for="user-goal">What do you want to improve?</label>
+                            <input type="text" id="user-goal" placeholder="e.g. Communication, Productivity...">
+                            
+                            <button id="generate-ai-path" class="btn btn-primary w-100">
+                                <span class="btn-text">Generate My Path</span>
+                                <span class="loader" style="display: none;"></span>
+                            </button>
+                        </div>
+                        
+                        <div id="ai-result" class="ai-result hidden">
+                            <h4>Your AI-Generated Daily Curriculum:</h4>
+                            <ul class="curriculum-list">
+                                <!-- Populated by JS -->
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="ai-learning-visual scroll-reveal delay-1">
+                    <img src="assets/ai_illustration.png" alt="AI Neural Network Learning" class="ai-illustration floating-anim">
+                </div>
+            </div>
+        </section>
+
+        <!-- How It Works Timeline -->
+        <section id="how-it-works" class="timeline-section">
+            <div class="container">
+                <h2 class="section-title text-center">How It Works</h2>
+                <div class="timeline">
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot">1</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Choose Interests</h3>
+                            <p>Tell our AI about your career goals and topics you want to explore.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot">2</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Learn Daily</h3>
+                            <p>Receive one highly-focused 5-minute lesson every single day.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item scroll-reveal">
+                        <div class="timeline-dot">3</div>
+                        <div class="timeline-content glass-card">
+                            <h3>Track & Master</h3>
+                            <p>Complete dynamic quizzes and watch your personalized skill tree evolve.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Skills Carousel -->
+        <section id="skills" class="skills-section">
+            <div class="container">
+                <h2 class="section-title text-center">Sample Micro-skills</h2>
+                <p class="section-subtitle text-center">Bite-sized knowledge you can apply immediately.</p>
+                
+                <div class="skills-carousel-container">
+                    <div class="skills-track">
+                        <div class="skill-card glass-card">
+                            <div class="skill-category">Productivity</div>
+                            <h4>Keyboard Shortcuts for Chrome</h4>
+                            <p>Save 20 minutes a day navigating your browser like a pro.</p>
+                            <div class="skill-meta"><span>🕒 4 min</span> <span>🔥 12k learners</span></div>
+                        </div>
+                        <div class="skill-card glass-card">
+                            <div class="skill-category">Communication</div>
+                            <h4>Remembering Names Easily</h4>
+                            <p>The "L-R-A" framework to never forget a face or a name again.</p>
+                            <div class="skill-meta"><span>🕒 5 min</span> <span>🔥 8k learners</span></div>
+                        </div>
+                        <div class="skill-card glass-card">
+                            <div class="skill-category">AI / Tech</div>
+                            <h4>Writing Better AI Prompts</h4>
+                            <p>Get exactly what you want from ChatGPT with the context-task-format rule.</p>
+                            <div class="skill-meta"><span>🕒 6 min</span> <span>🔥 25k learners</span></div>
+                        </div>
+                        <div class="skill-card glass-card">
+                            <div class="skill-category">Career</div>
+                            <h4>The 1-Sentence Resume Fix</h4>
+                            <p>Transform responsibility statements into impact statements instantly.</p>
+                            <div class="skill-meta"><span>🕒 3 min</span> <span>🔥 15k learners</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quiz & Progress Preview -->
+        <section class="progress-section glow-bg-alt">
+            <div class="container progress-container">
+                <div class="progress-visual scroll-reveal">
+                    <div class="dashboard-mockup glass-card">
+                        <div class="dash-header">
+                            <div>
+                                <div class="dash-title">Current Streak</div>
+                                <div class="dash-value">14 Days 🔥</div>
+                            </div>
+                            <div class="xp-badge">Level 8 (1200 XP)</div>
+                        </div>
+                        <div class="dash-progress-wrapper">
+                            <div class="dash-progress-label"><span>Communication Master</span> <span>80%</span></div>
+                            <div class="dash-progress-bar"><div class="dash-progress-fill" style="width: 80%"></div></div>
+                        </div>
+                        <div class="dash-progress-wrapper">
+                            <div class="dash-progress-label"><span>AI Productivity</span> <span>45%</span></div>
+                            <div class="dash-progress-bar"><div class="dash-progress-fill" style="width: 45%; background: var(--accent-purple);"></div></div>
+                        </div>
+                        <div class="quiz-preview">
+                            <div class="quiz-q">Which is NOT part of the L-R-A framework?</div>
+                            <div class="quiz-options">
+                                <div class="q-opt correct">React</div>
+                                <div class="q-opt">Listen</div>
+                                <div class="q-opt">Ask</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="progress-content scroll-reveal delay-1">
+                    <h2 class="section-title">Engaging & Rewarding</h2>
+                    <p class="section-subtitle">Our AI tracks your retention rates and automatically schedules review quizzes exactly when you're about to forget a concept.</p>
+                    <ul class="check-list">
+                        <li>✔️ Spaced Repetition Algorithms</li>
+                        <li>✔️ Earn Badges for Skill Trees</li>
+                        <li>✔️ Visual Progress Dashboards</li>
+                        <li>✔️ Shareable Certificates</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-title text-center">Loved by Learners</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card glass-card scroll-reveal">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="quote">"I never had time for courses. SkillByte's 5-minute lessons while I commute have totally transformed my productivity. The AI recommendations are scary accurate."</p>
+                        <div class="user-info">
+                            <div class="avatar" style="background: linear-gradient(135deg, #00C6FF, #0072FF)">S</div>
+                            <div>
+                                <strong>Sarah Jenkins</strong>
+                                <span>Product Manager</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card scroll-reveal delay-1">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="quote">"The prompt engineering micro-skills alone saved me hours at work. It feels like this app actually knows what I need to learn next."</p>
+                        <div class="user-info">
+                            <div class="avatar" style="background: linear-gradient(135deg, #F54EA2, #FF7676)">M</div>
+                            <div>
+                                <strong>Marcus T.</strong>
+                                <span>Software Engineer</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card glass-card scroll-reveal delay-2">
+                        <div class="stars">⭐⭐⭐⭐⭐</div>
+                        <p class="quote">"I'm on a 45-day streak! Gamifying microlearning is genius. It's the only habit I've actually managed to stick with this year."</p>
+                        <div class="user-info">
+                            <div class="avatar" style="background: linear-gradient(135deg, #17EAD9, #6078EA)">E</div>
+                            <div>
+                                <strong>Elena R.</strong>
+                                <span>Marketing Director</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section id="download" class="cta-section text-center">
+            <div class="container">
+                <div class="cta-box glass-card scroll-reveal">
+                    <h2 class="section-title">Start Your Learning Journey Today</h2>
+                    <p class="section-subtitle">Join 2 million+ users upgrading their minds 5 minutes at a time.</p>
+                    <div class="cta-buttons">
+                        <a href="/api/download/ios" class="btn btn-primary btn-large">Download for iOS</a>
+                        <a href="/api/download/android" class="btn btn-secondary btn-large">Download for Android</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <div class="logo">
+                    <span class="logo-icon">⚡</span> Skill<span class="text-gradient">Byte</span>
+                </div>
+                <p>AI-powered microlearning for the modern professional.</p>
+                <div class="social-links">
+                    <a href="#">𝕏</a>
+                    <a href="#">in</a>
+                    <a href="#">ig</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <div class="link-col">
+                    <h4>Product</h4>
+                    <a href="#">Features</a>
+                    <a href="#">AI Engine</a>
+                    <a href="#">Pricing</a>
+                </div>
+                <div class="link-col">
+                    <h4>Company</h4>
+                    <a href="#">About Us</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Blog</a>
+                </div>
+                <div class="link-col">
+                    <h4>Support</h4>
+                    <a href="#">Help Center</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 SkillByte Inc. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="main.js?v=3"></script>
+</body>
+</html>
