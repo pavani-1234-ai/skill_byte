@@ -1,25 +1,25 @@
-import http.server
-import socketserver
+import http.server #used to create http web server
+import socketserver #communication link between two servers
 import json
 import time
 
-PORT = 8080
+PORT = 8080 #local server port number
 
-class MyHttpRequestHandler(http.server.SimpleHTTPRequestHandler):
-    def do_GET(self):
+class MyHttpRequestHandler(http.server.SimpleHTTPRequestHandler): #handles http and create custom class names
+    def do_GET(self): #handles get requests
         # Handle the download API route
         if self.path.startswith('/api/download'):
-            self.send_response(200)
-            self.send_header('Content-type', 'text/plain')
+            self.send_response(200) #send http responce code
+            self.send_header('Content-type', 'text/plain') #sends http header
             self.send_header('Content-Disposition', 'attachment; filename="skillbyte_app.txt"')
-            self.end_headers()
-            self.wfile.write(b"This is a placeholder for the actual app installer file.\nCongratulations on downloading SkillByte!")
-            return
+            self.end_headers() #ends http headers section
+            self.wfile.write(b"This is a placeholder for the actual app installer file.\nCongratulations on downloading SkillByte!") #sends downloadable content text
+            return #stops method execution
         
         # Serve static files as usual
-        return super().do_GET()
+        return super().do_GET() #parent class get handler
 
-    def do_POST(self):
+    def do_POST(self): #sending user input
         # Handle the generate curriculum API route
         if self.path == '/api/generate':
             content_length = int(self.headers['Content-Length'])
